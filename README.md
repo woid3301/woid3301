@@ -1,4 +1,4 @@
-## About me
+## About Me
 
 Hello there, I'm **Woid**, a part-time student.
 
